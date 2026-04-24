@@ -1,0 +1,12 @@
+pandas>=2.2.0
+openpyxl>=3.1.2
+pydantic>=2.7.0
+pydantic-settings>=2.2.1
+python-dotenv>=1.0.1
+requests>=2.32.0
+beautifulsoup4>=4.12.3
+feedparser>=6.0.11
+APScheduler>=3.10.4
+tenacity>=8.2.3
+openai>=1.40.0
+google-genai>=1.0.0
